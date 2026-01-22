@@ -1,5 +1,5 @@
 
-const TOTAL_QUESTIONS = 4;
+const TOTAL_QUESTIONS = 10;
 let testWords = [];    
 let results = [];
 let currentIndex = 0;  
@@ -1327,6 +1327,7 @@ const words = [
     emphasis: 2
 }
 ]
+
 
 
 
